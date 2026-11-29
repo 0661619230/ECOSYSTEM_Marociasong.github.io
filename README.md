@@ -11,6 +11,16 @@ Music, videos, and other posts remain on their original platforms. This
 
 repository does not include Marociasong audio, videos, or personal artwork.
 
+## GitHub contribution activity
+
+<div align="center">
+  <a href="https://github.com/Marociasong">
+    <img src="public/assets/github-contribution-stats.svg" width="760" alt="Daily GitHub contribution activity for Marociasong" />
+  </a>
+</div>
+
+The chart is generated from GitHub's contribution calendar and refreshed daily.
+
 ## Development
 
 ```sh
