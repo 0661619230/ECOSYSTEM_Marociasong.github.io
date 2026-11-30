@@ -78,6 +78,7 @@ function EcoHeader({
         <a className="header-link github-link repositories-link" href={REPOSITORIES_URL} target="_blank" rel="noreferrer" aria-label="View repositories for Marociasong"><ThemeModeIcon className="header-logo-icon" /><span className="repository-label">Marociasong</span></a>
         <nav className="header-nav" aria-label="Main navigation">
           <a href="/">Home</a>
+          <a href="/blog.html">Stories</a>
           <a href="/about.html">About</a>
           <a href="/timeline.html">Watch</a>
           <a href="/#official-channels">Socials</a>
