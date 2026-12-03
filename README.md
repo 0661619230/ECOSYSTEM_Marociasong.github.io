@@ -57,6 +57,7 @@ The table below is generated from the source files and starter examples.
 | 🌐 HTML | 12.5% | 0.7% | 2 | `.html, .htm` | [Open](./starters/html/README.md) |
 <!-- language-metrics:end -->
 
+
 ## Attribution and license
 
 This site reuses code from the @eco ecosystem project by simoouahbiGHALINOA
