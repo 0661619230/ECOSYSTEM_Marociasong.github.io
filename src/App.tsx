@@ -1,3 +1,4 @@
+import SocialFollowWidget from './components/SocialFollowWidget';
 import React, { lazy, Suspense, useEffect, useState } from 'react';
 import { ECO_STORAGE_KEYS, readEcoCookie, setEcoCookie, writeSessionPreference } from './clientStorage';
 import {
@@ -199,6 +200,7 @@ function HomePage() {
           </div>
           <p className="hero-subtitle">Find Marociasong on YouTube and social media. This page links to the official profiles; music and videos remain on their original platforms.</p>
           <div className="hero-actions">
+            <SocialFollowWidget />
             <a className="primary-button logo-button" href={YOUTUBE_URL} target="_blank" rel="noreferrer"><ThemeModeIcon /> <Youtube size={17} /> Watch on YouTube <ArrowUpRight size={15} /></a>
             <GitHubFollowButton />
             <a className="secondary-button" href="#listen" onClick={(event) => {
